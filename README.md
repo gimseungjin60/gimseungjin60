@@ -6,12 +6,9 @@
 
 ### 김승진 · Seungjin Kim
 
-말 한마디, 사진 한 장으로 일상이 조금 편해지는 서비스를 만듭니다.<br/>
-웹 · 모바일 · AI를 오가며 **기획부터 배포까지** 혼자 끝까지 가져가는 걸 좋아해요.
 
-<a href="mailto:TODO@example.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:gimseungjin60@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://www.notion.so/TODO"><img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion"/></a>
-<a href="https://TODO-blog.example.com"><img src="https://img.shields.io/badge/Blog-000000?style=flat-square&logo=hashnode&logoColor=white" alt="Blog"/></a>
 <img src="https://img.shields.io/badge/Inha_Technical_College-2563EB?style=flat-square" alt="Inha Technical College"/>
 
 <br/>
