@@ -1,40 +1,37 @@
-# 안녕하세요, 김승진입니다 👋
+<div align="center">
 
-Java와 Spring Boot를 중심으로 백엔드 개발을 공부하고 있습니다.  
-학교와 팀 프로젝트에서 웹 서비스를 직접 만들며 개발 경험을 쌓아왔습니다.
+# 김승진 · Seungjin Kim
 
-<a href="mailto:gimseungjin60@gmail.com">이메일</a> · <a href="https://github.com/gimseungjin60">GitHub</a> · <a href="https://voiceplanner26.duckdns.org">Voice Planner 바로가기</a>
+**Java · Spring Boot · Backend Development**
+
+작은 아이디어를 직접 구현하며 배우고 있습니다.
+
+[GitHub](https://github.com/gimseungjin60) · [이메일](mailto:gimseungjin60@gmail.com) · [Voice Planner](https://voiceplanner26.duckdns.org)
+
+</div>
 
 ---
 
-## 프로젝트
+### About
 
-### ♻️ ReCarry
-폐캐리어를 회수하고 정비해 다시 대여하는 렌탈 서비스 MVP
+Java와 Spring Boot를 중심으로 백엔드 개발을 공부하고 있습니다.
 
-- 사용 기술: Java, Spring Boot, JPA, PostgreSQL, React
-- [GitHub 저장소](https://github.com/gimseungjin60/ReCarry)
+학교와 팀 프로젝트를 통해 웹·모바일 서비스를 만들어 봤고,  
+필요한 기능을 직접 구현하고 개선하는 과정에 관심이 있습니다.
 
-### 🎙️ Voice Planner
-음성으로 할 일을 기록하고 AI를 활용해 일정으로 정리하는 플래너
+현재는 **Java와 Spring Boot를 더 탄탄하게 익히는 것**에 집중하고 있습니다.
 
-- 사용 기술: Node.js, Express, MySQL, AI API
-- [GitHub 저장소](https://github.com/gimseungjin60/voice-planner) · [서비스 보기](https://voiceplanner26.duckdns.org)
+### Projects
 
-### 🌧️ Seoul Flood GNN
-하수관로 수위와 강우 데이터를 활용한 침수 위험 예측 및 시각화 프로젝트
-
-- 사용 기술: Python, GNN, Streamlit, Folium
-- [GitHub 저장소](https://github.com/gimseungjin60/seoul-flood-gnn)
-
-### 🎓 Inha-Catch
-장학금과 공모전 공고를 수집하고 AI 요약을 제공하는 알림 앱
-
-- 사용 기술: Spring Boot, React Native, Next.js, MySQL
-- [GitHub 저장소](https://github.com/gimseungjin60/inha-catch-app)
+| 프로젝트 | 소개 | 사용 기술 |
+|:--|:--|:--|
+| **[ReCarry](https://github.com/gimseungjin60/ReCarry)** | 폐캐리어를 회수·정비해 다시 대여하는 렌탈 서비스 MVP | Java · Spring Boot · JPA · PostgreSQL · React |
+| **[Voice Planner](https://github.com/gimseungjin60/voice-planner)** | 음성으로 할 일을 기록하고 AI를 활용해 일정으로 정리하는 플래너 ([서비스](https://voiceplanner26.duckdns.org)) | Node.js · Express · MySQL |
+| **[Seoul Flood GNN](https://github.com/gimseungjin60/seoul-flood-gnn)** | 하수관로 수위와 강우 데이터를 활용한 침수 위험 예측·시각화 프로젝트 | Python · GNN · Streamlit |
+| **[Inha-Catch](https://github.com/gimseungjin60/inha-catch-app)** | 장학금·공모전 공고를 수집하고 AI 요약을 제공하는 알림 앱 | Spring Boot · React Native · MySQL |
 
 <details>
-<summary>그 외 프로젝트</summary>
+<summary><strong>다른 프로젝트 더 보기</strong></summary>
 
 - [SignLink](https://github.com/gimseungjin60/SignLink_Main) — 웹캠과 손 랜드마크를 활용한 수어 인식 프로젝트
 - [BLACK-OUT](https://github.com/gimseungjin60/Ready-On) — 재난 행동수칙과 대피 정보를 제공하는 웹 프로젝트
@@ -43,23 +40,35 @@ Java와 Spring Boot를 중심으로 백엔드 개발을 공부하고 있습니�
 
 </details>
 
----
+### Tech
 
-## 기술
+<p>
+  <strong>Backend</strong><br/>
+  <img src="https://img.shields.io/badge/Java-333333?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-333333?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/Node.js-333333?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-333333?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+</p>
 
-**Backend**  
-Java · Spring Boot · Node.js · Express
+<p>
+  <strong>Frontend</strong><br/>
+  <img src="https://img.shields.io/badge/React-333333?style=flat-square&logo=react&logoColor=white" alt="React"/>
+  <img src="https://img.shields.io/badge/React_Native-333333?style=flat-square&logo=react&logoColor=white" alt="React Native"/>
+  <img src="https://img.shields.io/badge/TypeScript-333333?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-333333?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
+</p>
 
-**Frontend**  
-React · React Native · TypeScript · JavaScript
-
-**Database & Tools**  
-MySQL · PostgreSQL · Python · Docker · Git
+<p>
+  <strong>Database & Tools</strong><br/>
+  <img src="https://img.shields.io/badge/MySQL-333333?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-333333?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Python-333333?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Docker-333333?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Git-333333?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+</p>
 
 ---
 
 <div align="center">
-
-*하나씩 직접 만들어 보며 배우고 있습니다.*
-
+  <sub>꾸준히 배우고, 직접 만들어 보고, 조금씩 개선합니다.</sub>
 </div>
